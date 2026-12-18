@@ -1,0 +1,101 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or data, please cite the technical note it
+  accompanies (preferred citation below) and this repository. If you use the
+  model, please also cite LeWorldModel (reference below).
+type: software
+title: >-
+  Experiment Note 16 research artifact: The Geometry of Progress: Physical
+  and Latent Goal Alignment in LeWorldModel
+abstract: >-
+  The experiment of Experiment Note 16: the start-state family construction
+  and model-independent candidate generator for full-state goal-conditioned
+  Push-T, the frozen calibration criteria and calibration records, the frozen
+  confirmatory protocol, amendment, manifest and candidates, the original
+  scoring harness for the LeWorldModel Push-T checkpoint, the confirmatory
+  records for all 96 families (simulator states, encoded and predicted
+  latents, costs), the original analysis and independent verifier, and
+  offline tools that reproduce every value reported in the note.
+authors:
+  - family-names: Woollard
+    given-names: David M.
+repository-code: "https://github.com/woollard/note-016"
+license: Apache-2.0
+version: 1.0.0
+keywords:
+  - experimental-notes
+  - world models
+  - joint-embedding predictive architecture
+  - planning cost
+  - ranking agreement
+  - Push-T
+references:
+  - type: article
+    title: "LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels"
+    authors:
+      - family-names: Maes
+        given-names: Lucas
+      - family-names: Le Lidec
+        given-names: Quentin
+      - family-names: Scieur
+        given-names: Damien
+      - family-names: LeCun
+        given-names: Yann
+      - family-names: Balestriero
+        given-names: Randall
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2603.19312"
+    url: "https://arxiv.org/abs/2603.19312"
+  - type: software
+    title: "stable-worldmodel: A Platform for Reproducible World Modeling Research and Evaluation"
+    authors:
+      - family-names: Maes
+        given-names: Lucas
+      - family-names: Le Lidec
+        given-names: Quentin
+      - family-names: Facury
+        given-names: Luiz
+      - family-names: Massaudi
+        given-names: Nassim
+      - family-names: Chaurasia
+        given-names: Ayush
+      - family-names: Capuano
+        given-names: Francesco
+      - family-names: Gao
+        given-names: Richard
+      - family-names: Gillin
+        given-names: Taj
+      - family-names: Haramati
+        given-names: Dan
+      - family-names: Scieur
+        given-names: Damien
+      - family-names: LeCun
+        given-names: Yann
+      - family-names: Balestriero
+        given-names: Randall
+    year: 2026
+    repository-code: "https://github.com/galilai-group/stable-worldmodel"
+    commit: 21446f1ede6d5284e981bd7b47f432b994e6d812
+    identifiers:
+      - type: other
+        value: "arXiv:2605.21800"
+  - type: data
+    title: "LeWM Push-T expert dataset"
+    authors:
+      - name: galilai-group
+    url: "https://huggingface.co/datasets/galilai-group/lewm-pusht"
+    license: MIT
+preferred-citation:
+  type: report
+  title: "The Geometry of Progress: Physical and Latent Goal Alignment in LeWorldModel"
+  authors:
+    - family-names: Woollard
+      given-names: David M.
+      affiliation: Standard AI
+  collection-title: Experiment Notes
+  number: "16"
+  year: 2026
+  month: 12
+  url: "https://labs.standard.ai/notes/Note-16.pdf"

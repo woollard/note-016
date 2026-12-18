@@ -1,0 +1,35 @@
+{
+ "_comment": "Values as printed in Experiment Note 16 (December 2026). Used only to compare the reproduced values against the note at the note's printed precision; never used by the analysis.",
+ "n_confirmatory_families": 96,
+ "n_calibration_families": 16,
+ "n_calibration_criteria": 7,
+ "n_candidates_per_family": 8,
+ "horizon_steps": 25,
+ "n_invalid_candidates": 17,
+ "n_excluded_families": 0,
+ "physical_tie_threshold": 0.115,
+ "bootstrap_resamples": 10000,
+ "example_episode": 8859,
+ "values": [
+  {"name": "primary physical-predicted agreement (C1 excluded)", "key": "noC1.A", "printed": [0.751, 0.715, 0.785], "decimals": 3},
+  {"name": "strict ranking reversals (C1 excluded), percent", "key": "noC1.rev.mean", "printed": 24.9, "percent": true, "decimals": 1},
+  {"name": "all eight candidates", "key": "all.A", "printed": [0.808, 0.781, 0.833], "decimals": 3},
+  {"name": "all eight minus primary (paired)", "key": "all_minus_primary", "printed": [0.057, 0.046, 0.069], "decimals": 3},
+  {"name": "C1 and C8 excluded", "key": "noC1C8.A", "printed": [0.748, 0.709, 0.785], "decimals": 3},
+  {"name": "physical-encoded agreement", "key": "noC1.S1", "printed": [0.753, 0.718, 0.785], "decimals": 3},
+  {"name": "physical-encoded minus primary (paired)", "key": "noC1.S1_minus_A", "printed": [0.002, -0.024, 0.028], "decimals": 3},
+  {"name": "encoded-predicted agreement", "key": "noC1.S2", "printed": [0.845, 0.821, 0.868], "decimals": 3},
+  {"name": "both agree, percent", "key": "noC1.att_both_ok.mean", "printed": 67.5, "percent": true, "decimals": 1},
+  {"name": "prediction corrects disagreement, percent", "key": "noC1.att_enc_wrong_pred_ok", "printed": [7.6, 5.9, 9.4], "percent": true, "decimals": 1},
+  {"name": "prediction introduces disagreement, percent", "key": "noC1.att_enc_ok_pred_wrong", "printed": [7.8, 6.0, 9.6], "percent": true, "decimals": 1},
+  {"name": "both disagree, percent", "key": "noC1.att_both_wrong.mean", "printed": 17.2, "percent": true, "decimals": 1},
+  {"name": "block-only physical objective (agent weight 0)", "key": "noC1.w0.0", "printed": [0.629, 0.582, 0.674], "decimals": 3},
+  {"name": "lowest agreement across nonzero agent weights", "key": "min_nonzero_weight", "printed": 0.742, "decimals": 3},
+  {"name": "highest agreement across nonzero agent weights", "key": "max_nonzero_weight", "printed": 0.756, "decimals": 3}
+ ],
+ "counts": [
+  {"name": "expert replay reaches the native goal", "printed": "96/96"},
+  {"name": "expert replay ranked first by encoded cost", "printed": "95/96"},
+  {"name": "expert replay ranked first by predicted cost", "printed": "82/96"}
+ ]
+}

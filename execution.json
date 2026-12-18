@@ -1,0 +1,26 @@
+{
+ "_about": "What has been executed. The original stages ran once each in the private research repository; their records are in calib/ and results/. 'approvals' records whether the owner approved each optional operation for this public copy: all are false, and experiment/run.py additionally requires its explicit confirmation flags. Validation performed while this repository was prepared is listed in publication/PROVENANCE.json (preparation_validation).",
+ "note16-original": {
+  "executed": true,
+  "note": "Calibration v1 (tag calib-v1-run, 2026-11-26 16:00:23 -06:00; all K1-K7 pass), freeze (tag n16-v1-frozen, 17:03:23), confirmatory run and frozen analysis (tag n16-v1-results, 17:08:26; 96/96 families). This public copy does not re-execute them unless asked."
+ },
+ "approvals": {
+  "download_checkpoint": false,
+  "download_lowdim_columns": false,
+  "calibration_rerun": false,
+  "full_rerun": false
+ },
+ "estimates": {
+  "checkpoint_download_bytes": 72291990,
+  "lowdim_file_bytes": 97879336,
+  "model_environment_installed_bytes_approx": 1300000000,
+  "goal_frames_fetched_full_rerun": 96,
+  "goal_frames_fetched_calibration_rerun": 16,
+  "offline_reproduction_seconds": 2,
+  "smoke_seconds_cpu": 10,
+  "calibration_rerun_seconds_cpu": 29,
+  "full_rerun_seconds_cpu": 123,
+  "peak_host_memory_gb_smoke": 0.64,
+  "measured_on": "Apple silicon Mac, CPU only, December 2026"
+ }
+}

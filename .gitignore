@@ -1,0 +1,23 @@
+# New outputs (reproductions, verifications, reruns) go under runs/; the original records stay committed
+runs/
+
+# Fetched on demand by experiment/setup_upstream.py; never committed or redistributed
+checkpoints/
+data/
+
+# Credentials
+.env
+.env.*
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# OS
+.DS_Store

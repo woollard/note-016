@@ -1,0 +1,14 @@
+{
+ "confirmatory_authorized": true,
+ "manifest": "freeze/MANIFEST-n16-v1.json",
+ "single_run": true,
+ "by": "owner",
+ "date": "2026-11-26",
+ "channel": "chat instruction to the agent",
+ "scope": "freeze and execute the Note 16 confirmatory experiment and its frozen analysis once",
+ "conditions": [
+  "Amendment 1: C1 excluded from the primary; all-8 and no-C1/C8 secondaries; C1 positive control",
+  "agent-weight sweep and expert exclusions labelled calibration-informed, pre-confirmatory",
+  "local CPU only; no cloud resources; note cap $10"
+ ]
+}

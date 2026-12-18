@@ -1,0 +1,51 @@
+Experiment Note 16 research artifact
+Copyright 2026 David M. Woollard
+
+The source code and records in this repository are licensed under the Apache
+License, Version 2.0 (see LICENSE), with the third-party material described
+below, which is not covered by that license.
+
+Model. The experiment scores candidate actions with the LeWorldModel (LeWM)
+Push-T checkpoint:
+  Maes, Le Lidec, Scieur, LeCun, Balestriero (2026). LeWorldModel: Stable
+  End-to-End Joint-Embedding Predictive Architecture from Pixels.
+  arXiv:2603.19312. https://arxiv.org/abs/2603.19312
+The checkpoint is not included in this repository and is not covered by its
+license. experiment/setup_upstream.py fetches it from its original public
+location, pinned and hash-verified:
+  - https://huggingface.co/quentinll/lewm-pusht, revision
+    22b330c28c27ead4bfd1888615af1340e3fe9052 (weights.pt, config.json);
+    MIT license, as stated on the model card.
+
+Simulator and model code. The Push-T environment, the LeWM modules and the
+native planning cost (ShootingCostEvaluator, GoalMSE) come from
+stable-worldmodel (https://github.com/galilai-group/stable-worldmodel,
+commit 21446f1ede6d5284e981bd7b47f432b994e6d812, v0.1.1; MIT license,
+Copyright (c) 2026 GalilAI-group):
+  Maes, Le Lidec, Facury, Massaudi, Chaurasia, Capuano, Gao, Gillin,
+  Haramati, Scieur, LeCun, Balestriero (2026). stable-worldmodel: A Platform
+  for Reproducible World Modeling Research and Evaluation. arXiv:2605.21800.
+It is installed by pip from that commit and is not included here. The
+harness imports it unmodified. Some harness functions follow the evaluation
+code of https://github.com/lucas-maes/le-wm (commit
+8edfeb336732b5f3ce7b8b210d0ba370a09e2cac; MIT license, Copyright (c) 2026
+Lucas Maes), as their comments cite; no le-wm file is included.
+
+Dataset. Start states, goal states and expert actions are drawn from the
+LeWM Push-T expert dataset (https://huggingface.co/datasets/galilai-group/lewm-pusht,
+revision ea321e392348e3c65a18ab0d685f00e57be2c3e0, pusht_expert_train.lance;
+MIT license, as stated on the dataset card). The dataset is not
+redistributed. This repository contains, as experimental records, the start
+and goal states of the 96 confirmatory and 16 calibration families and of
+the other family lists in freeze/families.json, the 25-step expert action
+sequences replayed as candidate C1 (and reversed as C8), and, in
+results/n16-v1/ep*.npz and calib/v1/ep*.npz, one dataset goal frame per
+family (224 x 224 RGB) used by the secondary analysis S8. The low-dimensional
+columns needed to rebuild the family lists are fetched by
+experiment/setup_upstream.py.
+
+Push-T. The Push-T task was introduced with Diffusion Policy (Chi et al.,
+2023); the environment used here is the stable-worldmodel implementation.
+
+This repository is not affiliated with or endorsed by the LeWorldModel or
+stable-worldmodel authors or GalilAI.

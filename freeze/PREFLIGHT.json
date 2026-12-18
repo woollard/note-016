@@ -1,0 +1,38 @@
+{
+ "time": "2026-11-26T17:02:38-0600",
+ "checks": {
+  "test_suite_rc0": true,
+  "pipefail_propagates": true,
+  "gate_pattern_sees_failure": true,
+  "verify_freeze_all_pass": true,
+  "confirmatory_disjoint_from_calibration_dev_r2_reserve": true,
+  "no_confirmatory_outputs_exist": true
+ },
+ "test_suite_tail": [
+  "Ran 16 tests in 2.802s",
+  "",
+  "OK"
+ ],
+ "verify_checks": {
+  "sources": true,
+  "docs": true,
+  "families_json": true,
+  "confirmatory_final": true,
+  "candidate_files": true,
+  "weights": true,
+  "lowdim": true,
+  "disjoint": true,
+  "replay_byte_identical": true,
+  "candidate_validity": true,
+  "dnative_iff_native_success": true
+ },
+ "population_sizes": {
+  "calibration": 16,
+  "confirmatory": 96,
+  "reserve": 24,
+  "dev": 6,
+  "calibration_r2": 16,
+  "confirmatory_final": 96
+ },
+ "all_pass": true
+}

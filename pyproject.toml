@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "note-016"
+version = "1.0.0"
+description = "Research artifact for Experiment Note 16: The Geometry of Progress: Physical and Latent Goal Alignment in LeWorldModel"
+readme = "README.md"
+license = "Apache-2.0"
+authors = [{ name = "David M. Woollard" }]
+requires-python = ">=3.11"
+# Offline workflows (reproduction, independent verification, freeze and latent-cost checks, examples, offline tests):
+# numpy only, the version used originally.
+dependencies = ["numpy==2.4.6"]
+
+[project.optional-dependencies]
+# Low-dimensional dataset columns for experiment/setup_upstream.py --dataset (pylance reads the Lance table).
+dataset = ["pylance==14.0.3"]
+# The simulator and model environment is the original lock (Python 3.11): see README.md, "Simulator and model
+# setup" (experiment/requirements-model.txt and experiment/requirements-swm.txt). It is not an extra because
+# stable-worldmodel is installed without its dependencies, as it was originally.
+
+[project.urls]
+Note = "https://labs.standard.ai/notes/Note-16.pdf"
+Repository = "https://github.com/woollard/note-016"
+Model = "https://huggingface.co/quentinll/lewm-pusht"
+Dataset = "https://huggingface.co/datasets/galilai-group/lewm-pusht"
+
+[tool.setuptools]
+packages = []

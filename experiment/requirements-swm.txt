@@ -1,0 +1,2 @@
+# stable-worldmodel v0.1.1 at the commit used originally; installed without dependencies, as originally
+stable-worldmodel @ git+https://github.com/galilai-group/stable-worldmodel@21446f1ede6d5284e981bd7b47f432b994e6d812
